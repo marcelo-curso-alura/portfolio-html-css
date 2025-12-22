@@ -5,16 +5,21 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portifolio</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style/style.css">
 </head>
 <body>
-    <header></header>
+    <header class="cabecalho">
+        <nav class="cabecalho__menu">
+            <a class="cabecalho__menu__item" href="index.html">Home</a>
+            <a class="cabecalho__menu__item" href="about.html">Sobre mim</a>
+        </nav>
+    </header>
     <main class="container">
         <section class="container__conteudo">
             <h1 class="container__conteudo__titulo">
                 Eleve seu negócio digital a outro nível 
-                <strong>com um Front-end de qualidade!
-                </strong>
+                <spam class="titulo-destaque">com um Front-end de qualidade!
+                </spam>
             </h1>
             <p class="container__conteudo__paragrafo">
                 Olá! Sou Joana Santos, desenvolvedora 
@@ -24,12 +29,18 @@
                 conversar?
             </p>
             <div class="container__conteudo__botoes">
-                <a class="container__conteudo__botoes__botao" href="https://instagram.com/rafaballerini">Instagram</a>
-                <a class="container__conteudo__botoes__botao" href="https://github.com/guilhermeonrails">GitHub</a>
+                <h2 class="container__conteudo__botoes__subtitulo">
+                  Acesse minhas redes:   
+                </h2>
+                <a class="container__conteudo__botoes__botao" href="https://github.com/rafaellaballerini"><img src="./images/github.png" alt="">GitHub</a>
+                <a class="container__conteudo__botoes__botao" href="https://br.linkedin.com/in/rafaellaballerini"><img src="./images/linkedin.png" alt="">Linkedin</a>
+                <a class="container__conteudo__botoes__botao" href="https://www.twitch.tv/rafaballerinii"><img src="./images/twitch.png" alt="">Twitch</a>
             </div>
         </section>
-        <img src="imagem.png" alt="Foto da Joana Santos programando">
+        <img src="./images/imagem.png" alt="Foto da Joana Santos programando">
     </main>
-    <footer></footer>
+    <footer class="rodape">
+        <p>Desenvolvido por Alura</p>
+    </footer>
 </body>
 </html>
